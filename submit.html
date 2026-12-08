@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Submit a Story | Inkwell Stories</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="sub">
+<header class="site-header">
+  <a class="brand" href="index.html">Inkwell</a>
+  <nav aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="categories.html">Categories</a></li><li><a href="read.html">Read</a></li><li><a href="submit.html" class="active" aria-current="page">Submit a story</a></li><li><a href="about.html">About</a></li></ul></nav>
+  <button id="themeBtn" type="button" aria-label="Toggle dark mode">Night mode</button>
+</header>
+<main>
+<h1>Submit your story</h1>
+<div class="two-col">
+<form id="storyForm" novalidate>
+  <fieldset>
+    <legend>Story details</legend>
+    <label for="title">Title</label>
+    <input id="title" name="title" type="text" maxlength="80">
+    <small class="err" id="e-title"></small>
+    <label for="author">Pen name</label>
+    <input id="author" name="author" type="text">
+    <small class="err" id="e-author"></small>
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email">
+    <small class="err" id="e-email"></small>
+    <label for="category">Category</label>
+    <select id="category"><option value="">Choose a category</option><option>Fantasy</option><option>Horror</option><option>Mystery</option><option>Romance</option><option>Sci-Fi</option></select>
+    <small class="err" id="e-category"></small>
+    <p class="label">Audience</p>
+    <label class="inline"><input type="radio" name="aud" value="All ages" checked> All ages</label>
+    <label class="inline"><input type="radio" name="aud" value="Mature"> Mature</label>
+    <label for="summary">One-line summary</label>
+    <input id="summary" type="text" maxlength="120">
+    <small class="err" id="e-summary"></small>
+    <label for="body">Story text <span id="counter" class="note">0 / 100 characters minimum</span></label>
+    <textarea id="body" rows="9" placeholder="Separate chapters with a line containing ---"></textarea>
+    <small class="err" id="e-body"></small>
+    <label class="inline"><input type="checkbox" id="terms"> I own this story and agree to publish it here.</label>
+    <small class="err" id="e-terms"></small>
+  </fieldset>
+  <button class="btn" type="submit">Publish story</button>
+  <button class="btn ghost" type="reset" id="resetBtn">Clear</button>
+</form>
+<section>
+  <h2>Your published stories</h2>
+  <ul id="mine" class="plain"></ul>
+  <p id="msg" class="note" aria-live="polite"></p>
+</section>
+</div>
+</main>
+<footer class="site-footer">
+  <p>&copy; 2026 Inkwell Storytelling Platform. Stories belong to their authors.</p>
+  <p><a href="categories.html">Browse</a> &middot; <a href="submit.html">Write</a> &middot; <a href="data/stories.xml">stories.xml</a></p>
+</footer>
+<script src="stories.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

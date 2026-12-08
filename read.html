@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading Room | Inkwell Stories</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="read">
+<header class="site-header">
+  <a class="brand" href="index.html">Inkwell</a>
+  <nav aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="categories.html">Categories</a></li><li><a href="read.html" class="active" aria-current="page">Read</a></li><li><a href="submit.html">Submit a story</a></li><li><a href="about.html">About</a></li></ul></nav>
+  <button id="themeBtn" type="button" aria-label="Toggle dark mode">Night mode</button>
+</header>
+<main>
+<article class="reader" id="reader">
+  <p>Loading story&hellip;</p>
+</article>
+<aside class="reader-tools" id="tools" hidden>
+  <label for="chapterSel">Chapter</label>
+  <select id="chapterSel"></select>
+  <button type="button" id="prev" class="btn ghost">Previous</button>
+  <button type="button" id="next" class="btn ghost">Next</button>
+  <button type="button" id="smaller" class="btn ghost" aria-label="Smaller text">A-</button>
+  <button type="button" id="bigger" class="btn ghost" aria-label="Larger text">A+</button>
+  <button type="button" id="bookmark" class="btn ghost">Bookmark</button>
+</aside>
+<div class="progress" aria-hidden="true"><div id="bar"></div></div>
+</main>
+<footer class="site-footer">
+  <p>&copy; 2026 Inkwell Storytelling Platform. Stories belong to their authors.</p>
+  <p><a href="categories.html">Browse</a> &middot; <a href="submit.html">Write</a> &middot; <a href="data/stories.xml">stories.xml</a></p>
+</footer>
+<script src="stories.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

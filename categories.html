@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiction Categories | Inkwell Stories</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="cat">
+<header class="site-header">
+  <a class="brand" href="index.html">Inkwell</a>
+  <nav aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="categories.html" class="active" aria-current="page">Categories</a></li><li><a href="read.html">Read</a></li><li><a href="submit.html">Submit a story</a></li><li><a href="about.html">About</a></li></ul></nav>
+  <button id="themeBtn" type="button" aria-label="Toggle dark mode">Night mode</button>
+</header>
+<main>
+<h1>Fiction categories</h1>
+<section class="toolbar">
+  <label for="search">Search title or author</label>
+  <input type="search" id="search" placeholder="e.g. lighthouse">
+  <div id="chips" class="chips" role="group" aria-label="Filter by category"></div>
+</section>
+<p id="count" aria-live="polite"></p>
+<div id="results" class="cards"></div>
+<section>
+  <h2>Stories per category</h2>
+  <table>
+    <caption>Live count from the library</caption>
+    <thead><tr><th scope="col">Category</th><th scope="col">Stories</th><th scope="col">Chapters</th></tr></thead>
+    <tbody id="catTable"></tbody>
+  </table>
+  <button class="btn ghost" id="xmlBtn" type="button">Check stories.xml is well-formed</button>
+  <p id="xmlOut" class="note" aria-live="polite"></p>
+</section>
+</main>
+<footer class="site-footer">
+  <p>&copy; 2026 Inkwell Storytelling Platform. Stories belong to their authors.</p>
+  <p><a href="categories.html">Browse</a> &middot; <a href="submit.html">Write</a> &middot; <a href="data/stories.xml">stories.xml</a></p>
+</footer>
+<script src="stories.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

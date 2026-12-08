@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Inkwell Stories</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+<header class="site-header">
+  <a class="brand" href="index.html">Inkwell</a>
+  <nav aria-label="Main navigation"><ul><li><a href="index.html" class="active" aria-current="page">Home</a></li><li><a href="categories.html">Categories</a></li><li><a href="read.html">Read</a></li><li><a href="submit.html">Submit a story</a></li><li><a href="about.html">About</a></li></ul></nav>
+  <button id="themeBtn" type="button" aria-label="Toggle dark mode">Night mode</button>
+</header>
+<main>
+<section class="hero">
+  <h1>Stories worth staying up for.</h1>
+  <p>Read serialized fiction by chapter, or share your own with readers who love a good cliffhanger.</p>
+  <div class="actions"><a class="btn" href="categories.html">Browse stories</a><button class="btn ghost" id="surpriseBtn" type="button">Surprise me</button></div>
+  <p id="surprise" class="note" aria-live="polite"></p>
+</section>
+<section>
+  <h2>Featured this week</h2>
+  <div id="featured" class="cards"></div>
+</section>
+<section class="stats">
+  <article><strong id="statStories">0</strong><span>stories</span></article>
+  <article><strong id="statChapters">0</strong><span>chapters</span></article>
+  <article><strong id="statCats">0</strong><span>fiction categories</span></article>
+</section>
+</main>
+<footer class="site-footer">
+  <p>&copy; 2026 Inkwell Storytelling Platform. Stories belong to their authors.</p>
+  <p><a href="categories.html">Browse</a> &middot; <a href="submit.html">Write</a> &middot; <a href="data/stories.xml">stories.xml</a></p>
+</footer>
+<script src="stories.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

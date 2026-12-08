@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library>
+  <categories>
+    <category name="Fantasy"/>
+    <category name="Horror"/>
+    <category name="Mystery"/>
+    <category name="Romance"/>
+    <category name="Sci-Fi"/>
+  </categories>
+  <stories>
+    <story id="s1" category="Fantasy">
+      <title>The Lantern Keeper of Marrow Bay</title>
+      <author>Asha Verma</author>
+      <summary>A lighthouse keeper discovers her lamp guides more than ships.</summary>
+      <chapters>
+        <chapter number="1" title="The Last Match">Mira had tended the Marrow lamp for eleven winters. On the twelfth, the flame turned blue and the sea went silent.
+
+She climbed the stairs counting each step, as her grandmother had taught her. At the top, a shape stood in the glass: a ship made of fog, waiting for permission to dock.</chapter>
+        <chapter number="2" title="The Harbour of Fog">The fog ship carried no crew, only lanterns, hundreds of them, each holding a small flame that whispered a name.
+
+Mira understood then. Every light she had ever lit was a promise, and the dead had come to collect.</chapter>
+      </chapters>
+    </story>
+    <story id="s2" category="Sci-Fi">
+      <title>Orbit of Small Hours</title>
+      <author>Daniel Okafor</author>
+      <summary>On a silent station, a night-shift engineer receives a message from tomorrow.</summary>
+      <chapters>
+        <chapter number="1" title="Signal 0400">Station Calla kept thin hours. At 0400 the comms array chimed with a message stamped one day ahead.
+
+It read: do not open airlock six.</chapter>
+        <chapter number="2" title="Airlock Six">Ravi opened it anyway. Behind the door floated his own spare helmet, a note taped inside: you were right to be curious, now run.</chapter>
+      </chapters>
+    </story>
+    <story id="s3" category="Mystery">
+      <title>The Quiet Ledger</title>
+      <author>Priya Nair</author>
+      <summary>An accountant finds a mistake that someone died to hide.</summary>
+      <chapters>
+        <chapter number="1" title="A Number Out of Place">Everything balanced except one line: forty rupees, paid yearly to a name that did not exist.
+
+Meera traced it for three nights. On the fourth, the office lights went out on their own.</chapter>
+        <chapter number="2" title="The Name Behind the Name">The payee was real. He lived above the shop, and he had been waiting years for someone careful enough to ask.</chapter>
+      </chapters>
+    </story>
+    <story id="s4" category="Romance">
+      <title>Letters to the 6:15 Train</title>
+      <author>Sam Whitaker</author>
+      <summary>Two commuters exchange notes left in a seat pocket.</summary>
+      <chapters>
+        <chapter number="1" title="First Note">The first note said only: you read upside-down, I can tell. Nora smiled all the way to Platform 9.</chapter>
+      </chapters>
+    </story>
+    <story id="s5" category="Horror">
+      <title>What the Well Remembers</title>
+      <author>Lena Brooks</author>
+      <summary>Every village has a well. This one answers back.</summary>
+      <chapters>
+        <chapter number="1" title="Echo">Tomas dropped a stone and counted. Six seconds. Then, from far below, a small, patient voice counted back.
+
+One. Two. Three.</chapter>
+        <chapter number="2" title="Seven">On the seventh night the counting stopped, and something began to climb.</chapter>
+      </chapters>
+    </story>
+  </stories>
+</library>
